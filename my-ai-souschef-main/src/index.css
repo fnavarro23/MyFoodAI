@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Culinary Color System - Warm & Organic */
+    --background: 45 28% 96%;
+    --foreground: 20 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 15%;
+
+    /* Verde Salvia Profundo - Primary */
+    --primary: 85 30% 38%;
+    --primary-foreground: 45 28% 96%;
+
+    /* Crema Suave - Secondary */
+    --secondary: 45 35% 92%;
+    --secondary-foreground: 20 10% 15%;
+
+    --muted: 45 25% 88%;
+    --muted-foreground: 20 8% 45%;
+
+    /* Terracota Cálida - Accent */
+    --accent: 18 70% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 45 20% 85%;
+    --input: 45 20% 85%;
+    --ring: 85 30% 38%;
+
+    --radius: 1rem;
+
+    /* Custom Tokens */
+    --chef-sage: 85 30% 38%;
+    --chef-terracotta: 18 70% 60%;
+    --chef-cream: 45 28% 96%;
+    --chef-warm-shadow: 18 30% 40%;
+  }
+
+  .dark {
+    --background: 20 15% 12%;
+    --foreground: 45 28% 96%;
+
+    --card: 20 18% 16%;
+    --card-foreground: 45 28% 96%;
+
+    --popover: 20 18% 16%;
+    --popover-foreground: 45 28% 96%;
+
+    --primary: 85 35% 45%;
+    --primary-foreground: 20 15% 12%;
+
+    --secondary: 20 20% 22%;
+    --secondary-foreground: 45 28% 96%;
+
+    --muted: 20 20% 22%;
+    --muted-foreground: 45 18% 65%;
+
+    --accent: 18 75% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 45 28% 96%;
+
+    --border: 20 20% 22%;
+    --input: 20 20% 22%;
+    --ring: 85 35% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
